@@ -1,0 +1,12 @@
+
+{
+  "mcpServers": {
+    "docuquery-mcp": {
+      "command": "C:\\Users\\KIIT0001\\Downloads\\DocuQuery-MCP-local\\DocuQuery-MCP\\.venv\\Scripts\\python.exe",
+      "args": [
+        "src/server.py"
+      ],
+      "cwd": "C:\\Users\\KIIT0001\\Downloads\\DocuQuery-MCP-local\\DocuQuery-MCP"
+    }
+  }
+}
