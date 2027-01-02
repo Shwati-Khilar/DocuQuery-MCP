@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 from typing import List, Dict, Any
 
 from google import genai
@@ -107,7 +108,7 @@ class QATool:
         if not answer_text:
             raise RuntimeError("Gemini returned an empty response.")
 
-        sources = self._format_sources(hits)
+        sources = self._format_sources(hits, answer_text)
 
         return f"{answer_text}\n\n---\n**Sources:**\n{sources}"
 
@@ -138,17 +139,32 @@ class QATool:
             f"## Question\n\n{question}"
         )
 
-    def _format_sources(self, hits: List[Dict[str, Any]]) -> str:
-        """Deduplicate and format source references."""
+    def _format_sources(
+        self,
+        hits: List[Dict[str, Any]],
+        answer_text: str
+    ) -> str:
+        """Format only the sources explicitly cited in the answer."""
+
+        cited_indices = {
+            int(index)
+            for index in re.findall(r"\[(\d+)\]", answer_text)
+        }
 
         seen = set()
         lines = []
 
-        for hit in hits:
+        for index, hit in enumerate(hits, start=1):
+            if index not in cited_indices:
+                continue
+
             ref = hit["source_ref"]
 
             if ref not in seen:
                 seen.add(ref)
                 lines.append(f"- {ref}")
+
+        if not lines:
+            return "- No specific source was cited."
 
         return "\n".join(lines)

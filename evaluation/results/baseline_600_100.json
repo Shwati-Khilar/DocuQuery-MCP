@@ -1,0 +1,914 @@
+{
+  "benchmark": "DocuQuery RAG Evaluation v1",
+  "evaluation_type": "page-level retrieval",
+  "metrics": {
+    "Hit@1": 0.9,
+    "Hit@3": 0.95,
+    "Hit@5": 1.0,
+    "MRR": 0.9375,
+    "total_answerable_questions": 20,
+    "successful_retrievals_at_5": 20
+  },
+  "results": [
+    {
+      "id": "API-01",
+      "question": "Which algorithm does Northstar use, and when is a request admitted?",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.4918,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.5414,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.6054,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.6701,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.6965,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "API-02",
+      "question": "What are the Partner tier's default bucket capacity and refill rate?",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.2857,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.427,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.5781,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.627,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.638,
+          "relevant": true
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "API-03",
+      "question": "Why are Redis and a Lua script used for bucket updates?",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.379,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.4138,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.4883,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.5108,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.6349,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "API-04",
+      "question": "What conditions trigger an operational alert?",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.6604,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.6853,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.6871,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.7314,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.754,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 4,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "id": "LIB-01",
+      "question": "What are the weekday and weekend opening hours?",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.5074,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 2,
+          "distance": 0.6399,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.696,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.7191,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 2,
+          "distance": 0.8111,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "LIB-02",
+      "question": "How many visits were recorded and how did this compare with the previous term?",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.6727,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.7267,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.7489,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.7508,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.7641,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": "LIB-03",
+      "question": "How many books may an undergraduate borrow, and for how long?",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 2,
+          "distance": 0.1969,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.7142,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.7364,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 2,
+          "distance": 0.7376,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 1,
+          "distance": 0.8145,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "LIB-04",
+      "question": "Under what condition can a borrowed item be renewed?",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Campus_Library_Operations_Report.pdf",
+          "page": 2,
+          "distance": 0.5221,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.7497,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.7648,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.8045,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.811,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "REL-01",
+      "question": "What information should a release candidate include?",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.4987,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.5562,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.6094,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.682,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.6984,
+          "relevant": true
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "REL-02",
+      "question": "Which checks should be performed before release?",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.5128,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.5495,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.5765,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.5832,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.659,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "REL-03",
+      "question": "What should the staging smoke test cover?",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.5807,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.6876,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 1,
+          "distance": 0.7384,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.7433,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.7615,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "REL-04",
+      "question": "What situations justify considering a rollback?",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.4605,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Software_Release_Checklist.pdf",
+          "page": 2,
+          "distance": 0.6254,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.632,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 2,
+          "distance": 0.7305,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.7412,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "GARD-01",
+      "question": "How much sunlight do leafy vegetables and fruiting plants generally need?",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.4083,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.5219,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.6192,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.6803,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.7012,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "GARD-02",
+      "question": "What ingredients and proportions are suggested for container mix?",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.5237,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.6777,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.8113,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.8118,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.8712,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "GARD-03",
+      "question": "How deep should a container for tomatoes commonly be?",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.342,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.4663,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.6547,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.7231,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "API_Rate_Limiting_Technical_Guide.pdf",
+          "page": 1,
+          "distance": 0.8721,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "GARD-04",
+      "question": "How often should leaves be inspected for pests, and which pests are named?",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.3773,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 2,
+          "distance": 0.6049,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Gardening_Field_Guide.pdf",
+          "page": 1,
+          "distance": 0.6717,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.7602,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.7989,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "TREE-01",
+      "question": "What was the average afternoon surface-temperature difference between high- and low-canopy groups?",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.1618,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.2398,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.266,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.4098,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.4249,
+          "relevant": true
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "TREE-02",
+      "question": "How did researchers estimate canopy coverage and land-surface temperature?",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.1966,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.2885,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3061,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3154,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3182,
+          "relevant": true
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "TREE-03",
+      "question": "What share of pedestrian routes was shaded in each canopy group?",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3352,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3443,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.425,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.4508,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.4774,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "TREE-04",
+      "question": "Give two limitations of the urban tree-canopy study.",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 2,
+      "retrieved": [
+        {
+          "rank": 1,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.3452,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.3769,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.4032,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 2,
+          "distance": 0.4213,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "document": "Urban_Tree_Canopy_Research_Report.pdf",
+          "page": 1,
+          "distance": 0.4273,
+          "relevant": false
+        }
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}

@@ -1,0 +1,3594 @@
+{
+  "summary": {
+    "benchmark_questions": 20,
+    "evaluation_type": "page-level retrieval",
+    "experiments": [
+      {
+        "configuration": {
+          "chunk_size": 300,
+          "chunk_overlap": 50
+        },
+        "chunk_count": 89,
+        "ingestion_seconds": 0.071,
+        "indexing_seconds": 8.78,
+        "metrics": {
+          "Hit@1": 0.9,
+          "Hit@3": 0.95,
+          "Hit@5": 0.95,
+          "MRR": 0.9167,
+          "average_retrieval_latency_ms": 169.083,
+          "median_retrieval_latency_ms": 147.837
+        }
+      },
+      {
+        "configuration": {
+          "chunk_size": 600,
+          "chunk_overlap": 100
+        },
+        "chunk_count": 41,
+        "ingestion_seconds": 0.096,
+        "indexing_seconds": 7.751,
+        "metrics": {
+          "Hit@1": 0.9,
+          "Hit@3": 0.95,
+          "Hit@5": 1.0,
+          "MRR": 0.9375,
+          "average_retrieval_latency_ms": 100.783,
+          "median_retrieval_latency_ms": 102.786
+        }
+      },
+      {
+        "configuration": {
+          "chunk_size": 900,
+          "chunk_overlap": 150
+        },
+        "chunk_count": 25,
+        "ingestion_seconds": 0.049,
+        "indexing_seconds": 6.874,
+        "metrics": {
+          "Hit@1": 0.95,
+          "Hit@3": 1.0,
+          "Hit@5": 1.0,
+          "MRR": 0.9667,
+          "average_retrieval_latency_ms": 95.996,
+          "median_retrieval_latency_ms": 98.668
+        }
+      },
+      {
+        "configuration": {
+          "chunk_size": 600,
+          "chunk_overlap": 50
+        },
+        "chunk_count": 36,
+        "ingestion_seconds": 0.055,
+        "indexing_seconds": 6.276,
+        "metrics": {
+          "Hit@1": 0.9,
+          "Hit@3": 0.95,
+          "Hit@5": 1.0,
+          "MRR": 0.9375,
+          "average_retrieval_latency_ms": 103.728,
+          "median_retrieval_latency_ms": 87.053
+        }
+      }
+    ]
+  },
+  "experiment_details": [
+    {
+      "configuration": {
+        "chunk_size": 300,
+        "chunk_overlap": 50
+      },
+      "chunk_count": 89,
+      "ingestion_seconds": 0.071,
+      "indexing_seconds": 8.78,
+      "metrics": {
+        "Hit@1": 0.9,
+        "Hit@3": 0.95,
+        "Hit@5": 0.95,
+        "MRR": 0.9167,
+        "average_retrieval_latency_ms": 169.083,
+        "median_retrieval_latency_ms": 147.837
+      },
+      "results": [
+        {
+          "id": "API-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 334.664,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.3916,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4351,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5374,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5961,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6317,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 92.253,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.2905,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4341,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4677,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4875,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5183,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 118.561,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4427,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4573,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4973,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.555,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.5804,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 143.271,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.5361,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6388,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6753,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6829,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7015,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 87.61,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.4774,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.5343,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5523,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.6575,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6652,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-02",
+          "first_relevant_rank": null,
+          "reciprocal_rank": 0,
+          "retrieval_latency_ms": 89.331,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.6293,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.631,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.6511,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6816,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.696,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 118.135,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.1654,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.6773,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.6806,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.683,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.697,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 135.511,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5348,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.548,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.744,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7644,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.768,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 225.119,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4399,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.4669,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4986,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5788,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6017,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "REL-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 385.777,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4035,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.426,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.565,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5963,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6339,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "REL-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 193.295,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5227,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6674,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6785,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7005,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7063,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 152.41,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.4407,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.4835,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6077,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6241,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7078,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "GARD-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 175.653,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.2841,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.568,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6096,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6118,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6241,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 156.117,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5901,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5982,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7097,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.7658,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.8027,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "GARD-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 152.402,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.1916,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.4087,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6735,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.686,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7259,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 357.606,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.3251,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6162,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6719,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7635,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7708,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 102.715,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.1748,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2179,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2582,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2889,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3067,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 167.169,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.257,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2901,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3096,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.318,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3277,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-03",
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333333333333333,
+          "retrieval_latency_ms": 87.94,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3357,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3438,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3761,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3922,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4131,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 106.129,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3317,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3697,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3771,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3961,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3973,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": {
+        "chunk_size": 600,
+        "chunk_overlap": 100
+      },
+      "chunk_count": 41,
+      "ingestion_seconds": 0.096,
+      "indexing_seconds": 7.751,
+      "metrics": {
+        "Hit@1": 0.9,
+        "Hit@3": 0.95,
+        "Hit@5": 1.0,
+        "MRR": 0.9375,
+        "average_retrieval_latency_ms": 100.783,
+        "median_retrieval_latency_ms": 102.786
+      },
+      "results": [
+        {
+          "id": "API-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 53.622,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4918,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5414,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6054,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6701,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6965,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 94.638,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.2857,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.427,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5781,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.627,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.638,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 66.693,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.379,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.4138,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.4883,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5108,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6349,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-04",
+          "first_relevant_rank": 4,
+          "reciprocal_rank": 0.25,
+          "retrieval_latency_ms": 176.649,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6604,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6853,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6871,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7314,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.754,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 46.845,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.5074,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.6399,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.696,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7191,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.8111,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-02",
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "retrieval_latency_ms": 143.704,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6727,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7267,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7489,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7508,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7641,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 43.266,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.1969,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7142,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7364,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.7376,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.8145,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 107.916,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5221,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7497,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7648,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8045,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.811,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 109.278,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4987,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5562,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6094,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.682,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6984,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "REL-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 52.804,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5128,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5495,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5765,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5832,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.659,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 33.664,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5807,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6876,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7384,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7433,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7615,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 97.656,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.4605,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6254,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.632,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7305,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7412,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 112.814,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.4083,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5219,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6192,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6803,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7012,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 130.363,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5237,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6777,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.8113,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.8118,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.8712,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 46.965,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.342,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.4663,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6547,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7231,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8721,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 239.963,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.3773,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6049,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6717,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7602,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7989,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "TREE-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 181.272,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.1618,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2398,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.266,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4098,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4249,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 119.404,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.1966,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2885,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3061,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3154,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3182,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 44.241,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3352,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3443,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.425,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4508,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.4774,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "TREE-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 113.912,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3452,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3769,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.4032,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.4213,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4273,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": {
+        "chunk_size": 900,
+        "chunk_overlap": 150
+      },
+      "chunk_count": 25,
+      "ingestion_seconds": 0.049,
+      "indexing_seconds": 6.874,
+      "metrics": {
+        "Hit@1": 0.95,
+        "Hit@3": 1.0,
+        "Hit@5": 1.0,
+        "MRR": 0.9667,
+        "average_retrieval_latency_ms": 95.996,
+        "median_retrieval_latency_ms": 98.668
+      },
+      "results": [
+        {
+          "id": "API-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 133.827,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4397,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4532,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6772,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7054,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7113,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 119.997,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.3721,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4953,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5768,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6033,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7004,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 47.635,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4419,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.5316,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.5498,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5758,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6667,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-04",
+          "first_relevant_rank": 3,
+          "reciprocal_rank": 0.3333333333333333,
+          "retrieval_latency_ms": 70.732,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6451,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.666,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6967,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7395,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7519,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "LIB-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 77.088,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.5732,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.6496,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.6641,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.7576,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.8251,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 37.764,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7185,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7619,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7731,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7882,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7901,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 115.208,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.2694,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7079,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7602,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8463,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8608,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 36.714,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5528,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.8317,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8459,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.854,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.8653,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 109.181,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5229,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6359,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6405,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7369,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.8341,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 53.218,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5288,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.562,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6383,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.75,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7549,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 34.303,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6166,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7335,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7448,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7626,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7627,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 99.968,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5111,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6943,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7441,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7884,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7905,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "GARD-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 97.369,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.4188,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5755,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6676,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6822,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.715,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 155.648,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6115,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6173,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7681,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.8911,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.8944,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 232.226,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.207,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5211,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7715,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.9222,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.9249,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 109.885,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.4968,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6998,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7561,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.8123,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.8233,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "TREE-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 111.628,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2369,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3656,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3738,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3913,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4098,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 94.701,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2788,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2877,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3152,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4017,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4302,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 74.48,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3123,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.4161,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4244,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4709,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.5234,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "TREE-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 108.351,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3618,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4105,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.4131,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4152,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4607,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": {
+        "chunk_size": 600,
+        "chunk_overlap": 50
+      },
+      "chunk_count": 36,
+      "ingestion_seconds": 0.055,
+      "indexing_seconds": 6.276,
+      "metrics": {
+        "Hit@1": 0.9,
+        "Hit@3": 0.95,
+        "Hit@5": 1.0,
+        "MRR": 0.9375,
+        "average_retrieval_latency_ms": 103.728,
+        "median_retrieval_latency_ms": 87.053
+      },
+      "results": [
+        {
+          "id": "API-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 134.327,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4994,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5414,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6706,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6965,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7057,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 91.042,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.3455,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.3898,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5445,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5763,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6003,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "API-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 79.992,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.4686,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.491,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.5323,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.5721,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.6349,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "API-04",
+          "first_relevant_rank": 4,
+          "reciprocal_rank": 0.25,
+          "retrieval_latency_ms": 253.087,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6604,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.6906,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.6929,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7016,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7351,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 71.254,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.5638,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5904,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.6575,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.696,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.8111,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 62.121,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7267,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.727,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7312,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7388,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7508,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 83.064,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.1969,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.683,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.7077,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7364,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7769,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "LIB-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 109.502,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 2,
+              "distance": 0.5221,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.795,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.8164,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8215,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8411,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 36.708,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4987,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5724,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.682,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.7004,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Campus_Library_Operations_Report.pdf",
+              "page": 1,
+              "distance": 0.7596,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 78.684,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.4343,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.5495,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5832,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6345,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7722,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 63.674,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.5807,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7067,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7312,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7384,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.7567,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "REL-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 101.463,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.4767,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 2,
+              "distance": 0.6254,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 2,
+              "distance": 0.7061,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.7104,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.799,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 166.274,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.4083,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.545,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6192,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6647,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.6812,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 146.086,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.5077,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.8113,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.8118,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.8486,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.8712,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-03",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 136.995,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.322,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6547,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.7231,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "API_Rate_Limiting_Technical_Guide.pdf",
+              "page": 1,
+              "distance": 0.8955,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Software_Release_Checklist.pdf",
+              "page": 1,
+              "distance": 0.9005,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "GARD-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 233.821,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.3643,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 2,
+              "distance": 0.6049,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Gardening_Field_Guide.pdf",
+              "page": 1,
+              "distance": 0.6717,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.7191,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.7765,
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "TREE-01",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 39.203,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2078,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.275,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2951,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3709,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3995,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-02",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 112.399,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.2716,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3061,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3154,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3358,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3875,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-03",
+          "first_relevant_rank": 2,
+          "reciprocal_rank": 0.5,
+          "retrieval_latency_ms": 41.309,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3985,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4021,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4036,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4402,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.454,
+              "relevant": true
+            }
+          ]
+        },
+        {
+          "id": "TREE-04",
+          "first_relevant_rank": 1,
+          "reciprocal_rank": 1.0,
+          "retrieval_latency_ms": 33.563,
+          "retrieved": [
+            {
+              "rank": 1,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3683,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 2,
+              "distance": 0.3699,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.3725,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4273,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "document": "Urban_Tree_Canopy_Research_Report.pdf",
+              "page": 1,
+              "distance": 0.4343,
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

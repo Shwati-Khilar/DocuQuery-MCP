@@ -1,0 +1,78 @@
+{
+  "evaluation_name": "DocuQuery Gemini Answer Evaluation",
+  "benchmark": "DocuQuery RAG Evaluation v1",
+  "evaluated_at": "2027-01-02T07:47:18.411142+00:00",
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "top_k": 5,
+  "total_questions": 5,
+  "successful": 5,
+  "failed": 0,
+  "results": [
+    {
+      "id": "API-05",
+      "question": "Which cloud provider hosts the production infrastructure?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null,
+      "generated_answer": "Based on the provided context, there is no information regarding which cloud provider hosts the production infrastructure.\n\n---\n**Sources:**\n- Software_Release_Checklist.pdf – page 2\n- API_Rate_Limiting_Technical_Guide.pdf – page 1\n- Software_Release_Checklist.pdf – page 1",
+      "generation_latency_ms": 915.14,
+      "status": "success",
+      "error": null
+    },
+    {
+      "id": "LIB-05",
+      "question": "Who is the current library director?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null,
+      "generated_answer": "Based on the provided documents, there is no information given about who the current library director is.\n\n---\n**Sources:**\n- Campus_Library_Operations_Report.pdf – page 1\n- Campus_Library_Operations_Report.pdf – page 2\n- Software_Release_Checklist.pdf – page 1\n- Software_Release_Checklist.pdf – page 2\n- API_Rate_Limiting_Technical_Guide.pdf – page 2",
+      "generation_latency_ms": 831.53,
+      "status": "success",
+      "error": null
+    },
+    {
+      "id": "REL-05",
+      "question": "Which CI platform does the team use?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null,
+      "generated_answer": "Based on the provided context, there is no mention of which CI platform the team uses. The context does not contain enough information to answer this question.\n\n---\n**Sources:**\n- Software_Release_Checklist.pdf – page 2\n- Software_Release_Checklist.pdf – page 1\n- API_Rate_Limiting_Technical_Guide.pdf – page 1\n- Campus_Library_Operations_Report.pdf – page 1",
+      "generation_latency_ms": 657.83,
+      "status": "success",
+      "error": null
+    },
+    {
+      "id": "GARD-05",
+      "question": "Which brand of organic fertilizer is recommended?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null,
+      "generated_answer": "The provided context does not contain any information about specific brands of organic fertilizer.\n\n---\n**Sources:**\n- Urban_Gardening_Field_Guide.pdf – page 1\n- Urban_Gardening_Field_Guide.pdf – page 2\n- API_Rate_Limiting_Technical_Guide.pdf – page 1\n- Urban_Tree_Canopy_Research_Report.pdf – page 2",
+      "generation_latency_ms": 960.89,
+      "status": "success",
+      "error": null
+    },
+    {
+      "id": "TREE-05",
+      "question": "What was the total budget for the urban tree-planting programme?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null,
+      "generated_answer": "The provided context does not contain information about the total budget for the urban tree-planting programme.\n\n---\n**Sources:**\n- Urban_Tree_Canopy_Research_Report.pdf – page 2\n- Urban_Tree_Canopy_Research_Report.pdf – page 1\n- Urban_Gardening_Field_Guide.pdf – page 1",
+      "generation_latency_ms": 760.91,
+      "status": "success",
+      "error": null
+    }
+  ]
+}

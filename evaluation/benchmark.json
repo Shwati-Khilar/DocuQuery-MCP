@@ -1,0 +1,257 @@
+{
+  "benchmark_name": "DocuQuery RAG Evaluation v1",
+  "version": "1.0",
+  "description": "25 manually curated questions from five synthetic sample PDFs: 20 answerable and 5 intentionally unanswerable. Evidence strings and page numbers are based on extracted PDF text.",
+  "questions": [
+    {
+      "id": "API-01",
+      "document": "API_Rate_Limiting_Technical_Guide.pdf",
+      "question": "Which algorithm does Northstar use, and when is a request admitted?",
+      "answerable": true,
+      "expected_answer": "It uses a token-bucket algorithm; a request consumes one token and is admitted when at least one token is available. An empty bucket results in HTTP 429.",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Northstar uses a token-bucket algorithm. Each client has a bucket with a configured capacity. Tokens are added at a fixed refill rate. A request consumes one token; a request is admitted when at least one token is available."
+    },
+    {
+      "id": "API-02",
+      "document": "API_Rate_Limiting_Technical_Guide.pdf",
+      "question": "What are the Partner tier's default bucket capacity and refill rate?",
+      "answerable": true,
+      "expected_answer": "60 tokens and 30 tokens per minute.",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Partner 60 tokens 30 tokens/minute Per partner account"
+    },
+    {
+      "id": "API-03",
+      "document": "API_Rate_Limiting_Technical_Guide.pdf",
+      "question": "Why are Redis and a Lua script used for bucket updates?",
+      "answerable": true,
+      "expected_answer": "Redis shares bucket state across gateway instances; the Lua script atomically reads, calculates and updates state to reduce race conditions.",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Redis is used because its atomic operations support shared bucket state across multiple gateway instances. A Lua script reads, calculates, and updates the bucket in one atomic operation, reducing race conditions when concurrent requests arrive."
+    },
+    {
+      "id": "API-04",
+      "document": "API_Rate_Limiting_Technical_Guide.pdf",
+      "question": "What conditions trigger an operational alert?",
+      "answerable": true,
+      "expected_answer": "Redis command latency above 40 ms for five consecutive minutes, or fallback mode active for more than two minutes.",
+      "expected_source": "API_Rate_Limiting_Technical_Guide.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "An alert is triggered when Redis command latency exceeds 40 ms for five consecutive minutes, or when fallback mode remains active for more than two minutes."
+    },
+    {
+      "id": "API-05",
+      "document": "API_Rate_Limiting_Technical_Guide.pdf",
+      "question": "Which cloud provider hosts the production infrastructure?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null
+    },
+    {
+      "id": "LIB-01",
+      "document": "Campus_Library_Operations_Report.pdf",
+      "question": "What are the weekday and weekend opening hours?",
+      "answerable": true,
+      "expected_answer": "Weekdays: 8:00 a.m. to 10:00 p.m.; weekends: 9:00 a.m. to 6:00 p.m.",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "The main library is open from 8:00 a.m. to 10:00 p.m. Monday through Friday, and from 9:00 a.m. to 6:00 p.m. on weekends."
+    },
+    {
+      "id": "LIB-02",
+      "document": "Campus_Library_Operations_Report.pdf",
+      "question": "How many visits were recorded and how did this compare with the previous term?",
+      "answerable": true,
+      "expected_answer": "18,420 visits, a 12 percent increase compared with the previous term.",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "The library recorded 18,420 visits during the term, a 12 percent increase compared with the previous term."
+    },
+    {
+      "id": "LIB-03",
+      "document": "Campus_Library_Operations_Report.pdf",
+      "question": "How many books may an undergraduate borrow, and for how long?",
+      "answerable": true,
+      "expected_answer": "Up to six books for 14 days.",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "Undergraduate students may borrow up to six books for 14 days."
+    },
+    {
+      "id": "LIB-04",
+      "document": "Campus_Library_Operations_Report.pdf",
+      "question": "Under what condition can a borrowed item be renewed?",
+      "answerable": true,
+      "expected_answer": "Renewals are permitted twice when the item has no active hold request.",
+      "expected_source": "Campus_Library_Operations_Report.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "Renewals are permitted twice when an item has no active hold request."
+    },
+    {
+      "id": "LIB-05",
+      "document": "Campus_Library_Operations_Report.pdf",
+      "question": "Who is the current library director?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null
+    },
+    {
+      "id": "REL-01",
+      "document": "Software_Release_Checklist.pdf",
+      "question": "What information should a release candidate include?",
+      "answerable": true,
+      "expected_answer": "A named owner, version identifier, summary of user-visible changes, and rollback plan.",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "A release candidate should have a named owner, a version identifier, a summary of user-visible changes, and a rollback plan."
+    },
+    {
+      "id": "REL-02",
+      "document": "Software_Release_Checklist.pdf",
+      "question": "Which checks should be performed before release?",
+      "answerable": true,
+      "expected_answer": "Run unit and integration tests, review unresolved high-severity defects, and verify configuration uses environment variables rather than hard-coded secrets.",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Before release, the team should run automated unit tests and integration tests, review unresolved high-severity defects, and verify that configuration values are supplied through environment variables rather than hard-coded secrets."
+    },
+    {
+      "id": "REL-03",
+      "document": "Software_Release_Checklist.pdf",
+      "question": "What should the staging smoke test cover?",
+      "answerable": true,
+      "expected_answer": "Authentication, the primary user journey, and any critical external integration.",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "Perform a smoke test covering authentication, the primary user journey, and any critical external integration."
+    },
+    {
+      "id": "REL-04",
+      "document": "Software_Release_Checklist.pdf",
+      "question": "What situations justify considering a rollback?",
+      "answerable": true,
+      "expected_answer": "A critical user journey is unavailable, data integrity is at risk, or error rates exceed the agreed threshold.",
+      "expected_source": "Software_Release_Checklist.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "A rollback should be considered when a critical user journey is unavailable, data integrity is at risk, or error rates exceed the team's agreed threshold."
+    },
+    {
+      "id": "REL-05",
+      "document": "Software_Release_Checklist.pdf",
+      "question": "Which CI platform does the team use?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null
+    },
+    {
+      "id": "GARD-01",
+      "document": "Urban_Gardening_Field_Guide.pdf",
+      "question": "How much sunlight do leafy vegetables and fruiting plants generally need?",
+      "answerable": true,
+      "expected_answer": "Leafy vegetables: four to six hours; fruiting plants: six to eight hours daily.",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Most leafy vegetables grow well with four to six hours of sunlight each day. Fruiting plants such as tomatoes and peppers generally benefit from six to eight hours."
+    },
+    {
+      "id": "GARD-02",
+      "document": "Urban_Gardening_Field_Guide.pdf",
+      "question": "What ingredients and proportions are suggested for container mix?",
+      "answerable": true,
+      "expected_answer": "Coco coir, compost and perlite in equal proportions by volume.",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "A general-purpose container mix can combine coco coir, compost, and perlite in equal proportions by volume."
+    },
+    {
+      "id": "GARD-03",
+      "document": "Urban_Gardening_Field_Guide.pdf",
+      "question": "How deep should a container for tomatoes commonly be?",
+      "answerable": true,
+      "expected_answer": "30 to 40 centimetres deep.",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Tomatoes require larger containers, commonly 30 to 40 centimetres deep, to support their root systems."
+    },
+    {
+      "id": "GARD-04",
+      "document": "Urban_Gardening_Field_Guide.pdf",
+      "question": "How often should leaves be inspected for pests, and which pests are named?",
+      "answerable": true,
+      "expected_answer": "Once or twice a week; aphids, mites and other pests.",
+      "expected_source": "Urban_Gardening_Field_Guide.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "Inspect the underside of leaves once or twice a week for aphids, mites, and other pests."
+    },
+    {
+      "id": "GARD-05",
+      "document": "Urban_Gardening_Field_Guide.pdf",
+      "question": "Which brand of organic fertilizer is recommended?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null
+    },
+    {
+      "id": "TREE-01",
+      "document": "Urban_Tree_Canopy_Research_Report.pdf",
+      "question": "What was the average afternoon surface-temperature difference between high- and low-canopy groups?",
+      "answerable": true,
+      "expected_answer": "High-canopy averaged 34.2°C; low-canopy averaged 38.1°C, a difference of 3.9°C.",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "the high-canopy group averaged 34.2°C, while the low-canopy group averaged 38.1°C: a difference of 3.9°C."
+    },
+    {
+      "id": "TREE-02",
+      "document": "Urban_Tree_Canopy_Research_Report.pdf",
+      "question": "How did researchers estimate canopy coverage and land-surface temperature?",
+      "answerable": true,
+      "expected_answer": "High-resolution imagery, checked with 60 ground-truth points, estimated canopy coverage; satellite imagery on eight cloud-free dates estimated surface temperature.",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Canopy coverage was estimated from high-resolution imagery and checked using 60 ground-truth observation points. Afternoon land-surface temperature was estimated from satellite imagery on eight cloud-free observation dates."
+    },
+    {
+      "id": "TREE-03",
+      "document": "Urban_Tree_Canopy_Research_Report.pdf",
+      "question": "What share of pedestrian routes was shaded in each canopy group?",
+      "answerable": true,
+      "expected_answer": "46% in the high-canopy group and 18% in the low-canopy group.",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 1,
+      "relevant_evidence": "Shaded pedestrian route share 18% 46%"
+    },
+    {
+      "id": "TREE-04",
+      "document": "Urban_Tree_Canopy_Research_Report.pdf",
+      "question": "Give two limitations of the urban tree-canopy study.",
+      "answerable": true,
+      "expected_answer": "It covered only six neighbourhoods and eight satellite observation dates; land-surface temperature is not the same as pedestrian-level air temperature.",
+      "expected_source": "Urban_Tree_Canopy_Research_Report.pdf",
+      "expected_page": 2,
+      "relevant_evidence": "The study covered only six neighbourhoods and eight satellite observation dates. Cloud-free image availability limited the sampling schedule. Satellite-derived land-surface temperature is not the same as the air temperature experienced by pedestrians."
+    },
+    {
+      "id": "TREE-05",
+      "document": "Urban_Tree_Canopy_Research_Report.pdf",
+      "question": "What was the total budget for the urban tree-planting programme?",
+      "answerable": false,
+      "expected_answer": null,
+      "expected_source": null,
+      "expected_page": null,
+      "relevant_evidence": null
+    }
+  ]
+}
